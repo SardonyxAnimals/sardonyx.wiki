@@ -1,3 +1,8 @@
+#### 2º Entrega:
+<ul>
+<li><a href="https://github.com/SardonyxAnimals/sardonyx/wiki/Flexibiliza%C3%A7%C3%A3o-das-imagens">Flexibilização das imagens</a></li>
+</ul>
+
 #### 3º Entrega: 
 <ul>
 <li><a href="https://github.com/SardonyxAnimals/sardonyx/wiki/Header(Cabe%C3%A7alho)">Header(Cabeçalho)<a/>
