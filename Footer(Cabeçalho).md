@@ -1,4 +1,6 @@
-`    <div>
+Abaixo pode-se encontrar todo o código utilizado para a criação da tabela na página index.html, com tags e atributos:
+```html
+ <div>
 
         <table>
             <caption>
@@ -51,4 +53,5 @@
             <tfoot>
             </tfoot>
         </table>
-    </div>`
+    </div>
+```
