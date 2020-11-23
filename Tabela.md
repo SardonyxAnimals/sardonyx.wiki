@@ -1,7 +1,7 @@
-Abaixo pode-se encontrar todo o código utilizado para a criação da tabela na página index.html, com tags e atributos:
+Abaixo pode-se encontrar todo o código utilizado para a criação da tabela na página ```index.html```, com tags e atributos.<br>
+Implementação da tabela em ```html```:
 ```html
  <div>
-
         <table>
             <caption>
                 Conheça algumas das leis que protejem nossos animais!
@@ -54,4 +54,50 @@ Abaixo pode-se encontrar todo o código utilizado para a criação da tabela na 
             </tfoot>
         </table>
     </div>
+```
+Implementação da tabela em ```css```:
+```css
+/* tabela (nao responsiva)*/
+        
+        table {
+            margin: 50px;
+            width: 850px;
+            border: 2px solid black;
+            border-collapse: collapse;
+            padding: 10px;
+        }
+        
+        caption {
+            font-weight: bold;
+            color: black;
+            font-size: 25px;
+            background-color: #7dc9e0;
+            padding: 5px;
+            border: 1px solid black;
+            border-bottom: 0px;
+        }
+        
+        th,
+        td {
+            border: 2px solid black;
+            text-align: center;
+            font-size: 18px;
+        }
+        
+        tr {
+            color: black;
+        }
+        
+        thead {
+            font-size: 15px;
+            color: black;
+            background-color: #7dc9e0;
+        }
+        
+        tbody>tr:nth-child(even) {
+            background-color: #7dc9e0;
+        }
+
+
+
 ```
