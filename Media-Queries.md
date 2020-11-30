@@ -69,5 +69,53 @@ Portanto, os @media podem ser encontrado no diretório ```css/index.css```, com 
                 left: 0;
             }
         }
-
+        /* media query da tabela para todos os dispositivos com no máximo 800px*/
+        
+        @media all and (max-width:800px) {
+            .tabela tbody tr td {
+                display: block;
+                text-align: center;
+                border: none;
+            }
+            table {
+                border: none;
+                width: 80%;
+            }
+            .tabela tbody tr td :before {
+                content: "";
+                position: absolute;
+                display: block;
+                border: none;
+                text-align: center;
+            }
+            .tabela .leis {
+                font-size: 18px;
+                font-weight: 700;
+                background-color: rgba(125, 201, 224, 0.16);
+                border: none;
+                padding: 7px;
+            }
+            .tabela .leiseven {
+                background-color: rgba(45, 121, 145, 0.185);
+                font-size: 18px;
+                font-weight: 700;
+                border: none;
+                padding: 7px;
+            }
+            .tabela thead {
+                display: none;
+                border: none;
+            }
+            table tbody tr {
+                display: block;
+                border: 1px solid black;
+            }
+            .tabela td,
+            th {
+                border: none;
+            }
+            .tabela tbody {
+                border: none;
+            }
+        }
 ```
