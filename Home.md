@@ -21,3 +21,8 @@
 <li><a href="https://github.com/SardonyxAnimals/sardonyx/wiki/Media-Queries">Media Queries</a>
 <li><a href="https://github.com/SardonyxAnimals/sardonyx/wiki/Formul%C3%A1rio">Formulario</a>
 </ul>
+
+#### 6º Entrega:
+<ul>
+<li><a href="https://github.com/SardonyxAnimals/sardonyx/wiki/JS---Formul%C3%A1rio(valida%C3%A7%C3%A3o)">JS - Formulário</a></li>
+<li><a href="https://github.com/SardonyxAnimals/sardonyx/wiki/JS---Formul%C3%A1rio(valida%C3%A7%C3%A3o)">JS - Formulário</a></li>
