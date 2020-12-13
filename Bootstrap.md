@@ -1,4 +1,4 @@
-Então, nós para fazer o uso do bootstrap, utilizamos, incialmente, a pasta ```node_modules```, pois contém várias ferramentas e informações necessárias para o proveito de tal questão. Contudo, o servidor acabou não encontrando essas informações, e criamos o "nosso" bootstrap, assim, ele pode ser encontrado em ```css/bootstrap.css```. Nesse sentido, os script e css que utilizamos foram estes:
+Então, para fosse aplicado a usabilidade bootstrap, utilizamos, incialmente, a pasta ```node_modules```, pois contém várias ferramentas e informações necessárias para o proveito de tal questão. Contudo, o servidor acabou não encontrando essas informações, e criamos o "nosso" bootstrap, assim, ele pode ser encontrado em ```css/bootstrap.css```. Nesse sentido, os scripts e css que utilizamos foram estes:
 
 ```html
 <head>
@@ -18,7 +18,7 @@ Então, nós para fazer o uso do bootstrap, utilizamos, incialmente, a pasta ```
     <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.2.1/js/bootstrap.min.js"></script>
     <!-- fim -->
 ```
-Dessa forma, por meio dessas linhas de códigos fizemos três modificações em quase todo o site, utilizando bootstrap.
+Dessa forma, por meio dessas linhas de códigos, fizemos três modificações, em quase todo o site, utilizando bootstrap.
 Sendo eles:
 
 <ul>
