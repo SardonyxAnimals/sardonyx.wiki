@@ -1,4 +1,4 @@
-Então, para que fosse aplicado a usabilidade bootstrap, utilizamos, incialmente, a pasta ```node_modules```, pois contém várias ferramentas e informações necessárias para o proveito de tal questão. Contudo, o servidor acabou não encontrando essas informações, e criamos o "nosso" bootstrap, assim, ele pode ser encontrado em ```css/bootstrap.css```. Nesse sentido, os scripts e css que utilizamos foram estes:
+Então, para que fosse aplicado a usabilidade do bootstrap, utilizamos, incialmente, a pasta ```node_modules```, pois contém várias ferramentas e informações necessárias para o proveito de tal questão. Contudo, o servidor acabou não encontrando essas informações, e criamos o "nosso" bootstrap, assim, ele pode ser encontrado em ```css/bootstrap.css```. Nesse sentido, os scripts e css que utilizamos foram estes:
 
 ```html
 <head>
